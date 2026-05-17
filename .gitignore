@@ -1,0 +1,107 @@
+# ==========================================
+# Byte-compiled / optimized / DLL files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+bin/
+include/
+lib/
+lib64/
+share/
+pip-selfcheck.json
+
+# ==========================================
+# Environment Variables and Secrets (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.*
+!.env.example
+*.pem
+*.key
+certs/
+
+# ==========================================
+# Testing and Coverage
+# ==========================================
+.htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# ==========================================
+# Logging and Jupyter Notebooks
+# ==========================================
+*.log
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# Packaging and Distributions
+# ==========================================
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# IDEs, Editors, and OS Files
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / IntelliJ
+.idea/
+
+# OS-specific
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+
+# ==========================================
+# Optional: Heavy Data / AI Models
+# (Uncomment if working with large datasets/weights)
+# ==========================================
+# data/
+# datasets/
+# *.pt
+# *.pth
+# *.onnx
+# *.pkl
+# *.h5

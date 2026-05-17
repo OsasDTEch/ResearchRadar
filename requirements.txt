@@ -1,0 +1,11 @@
+# requirements.txt
+
+fastapi
+uvicorn
+python-multipart
+pydantic-ai-slim[duckduckgo]
+pydantic-ai-slim[openai]
+langgraph
+pymupdf
+openai
+python-dotenv
